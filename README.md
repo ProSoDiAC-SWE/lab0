@@ -1,27 +1,39 @@
 # 👥 OOP Contributors
 
-Benvenuto nel repository collaborativo del corso di **Programmazione ad Oggetti** @ UniME!
+Benvenuto nel repository del corso di **Programmazione ad Oggetti** @ UniME!
 
-Questo repository raccoglie i profili degli studenti del corso. Il tuo obiettivo è aggiungere il tuo file di profilo tramite una **Pull Request**.
+Il tuo obiettivo è aggiungere il tuo file di profilo tramite una **Pull Request** sulla repo che ti è stata assegnata.
 
 ---
 
 ## 🎯 Obiettivo
 
 Contribuire al repository usando il flusso di lavoro collaborativo:
-**Fork → Clone → Branch → Commit → Push → Pull Request**
+**Clone → Branch → Commit → Push → Pull Request → Merge**
 
 ---
 
 ## 📋 Istruzioni
 
-### 1. Fork del repository
-Clicca sul pulsante **Fork** in alto a destra e seleziona il tuo account.
+### 1. Accetta l'invito
+Accetta l'invito ricevuto via email o link. Ti verrà assegnata una repository personale all'interno dell'organizzazione:
 
-### 2. Clone del tuo fork
+```
+https://github.com/ProSoDiAC-SWE/lab0-<tuousername>
+```
+
+### 2. Clona la tua repository
+
+**Con HTTPS:**
 ```bash
-git clone https://github.com/TUO-USERNAME/oop-contributors.git
-cd oop-contributors
+git clone https://github.com/ProSoDiAC-SWE/lab0-<tuousername>.git
+cd lab0-<tuousername>
+```
+
+**Con SSH** (se hai già configurato una chiave SSH su GitHub):
+```bash
+git clone git@github.com:ProSoDiAC-SWE/lab0-<tuousername>.git
+cd lab0-<tuousername>
 ```
 
 ### 3. Crea un branch
@@ -42,18 +54,21 @@ git push origin add-contributor-TUONOME
 ```
 
 ### 6. Apri la Pull Request
-- Vai sul **tuo** fork su GitHub
+- Vai sulla tua repository su GitHub
 - Clicca su **"Compare & pull request"**
-- Verifica che il `base repository` sia `ProSoDiAC-SWE/oop-contributors`
 - Scrivi un titolo descrittivo: `Add student: Nome Cognome`
 - Clicca **"Create pull request"**
+
+### 7. Mergia il codice
+- Controlla che non ci siano conflitti
+- Clicca **"Merge pull request"** → **"Confirm merge"**
 
 ---
 
 ## 📁 Struttura del repository
 
 ```
-oop-contributors/
+lab0-<tuousername>/
 ├── README.md
 └── contributors/
     ├── template.md        ← Copia questo file
